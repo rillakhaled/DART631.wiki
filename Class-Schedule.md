@@ -15,7 +15,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
     
 * Lecture
 * Readings: 
-  * Gaver, William. 2008. Designing for Homo Ludens, Still. In (Re)Searching the Digital Bauhaus.
+  * [Gaver, William. 2008. Designing for Homo Ludens, Still. In (Re)Searching the Digital Bauhaus.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CB7)
   * Malpass, Matt. 2017. Practice. In Critical Design in Context.
   * [DiSalvo, Carl. 2013. Design as Agonism. In Adversarial Design.](http://reserves.concordia.ca/ares/ares.dll/plink?143B42F7)
 * Begin work on [[Video Prototype]] (1 day exercise)
@@ -54,7 +54,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 * Lecture
 * Readings:
-  * Bardzell, Shaowen and Bardzell, Jeffrey. 2011. Towards a feminist HCI methodology: social science, feminism, and HCI
+  * [Bardzell, Shaowen and Bardzell, Jeffrey. 2011. Towards a feminist HCI methodology: social science, feminism, and HCI.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CB8)
   * Rode, Jennifer. 2011. A theoretical agenda for feminist HCI.
 * P5 studio.
 
