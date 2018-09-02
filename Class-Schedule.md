@@ -1,6 +1,6 @@
 This is a tentative plan for what we will do over the next 13 weeks. Keep checking back here for an up-to-date plan.
 
-### W1: 4th September: Introduction / Epistemology
+### W1: 04.09: Introduction / Epistemology
     
 * Introduction to DART 631
 * Values exercise
@@ -55,7 +55,52 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
   * Rode, Jennifer. 2011. A theoretical agenda for feminist HCI.
 * P5 studio.
 
-### W7: Project I Demo Day
+### W7: 16.10: Project I Demo Day
 
 * Project I due
 * Demonstrations of Project I
+
+### W8: 23.10: The Internet of Things
+
+* Lecture
+* Readings:
+  * Nansen, Bjorn et al. 2014. An Internet of Social Things.
+  * Carroll, John. 2019. The Internet of Places: Technology, Communications and Computing.
+* Arduino workshop 1.
+
+### W9: 30.10: Sustainable Interaction Design
+
+* Lecture
+* Readings:
+  * Blevis, Eli. 2007. Sustainable Interaction Design: Invention & Disposal, Renewal & Reuse
+  * Roedl, David et al. 2015. Sustainable Making? Balancing Optimism and Criticism in HCI Discourse.
+* Arduino workshop 2.
+
+### W10: 06.11: Data and the Self
+
+* Lecture
+* Readings:
+  *  Crawford, Kate. 2015. Our metrics, ourselves: A hundred years of self-tracking from the weight scale to the wrist wearable device.
+  *  Sharon, Tamar and Zandbergen, Dorian. 2017. From data fetishism to quantifying selves: Self-tracking practices and the other values of data.
+* Data visualisation studio.
+
+### W11: 13.11: Embodiment.
+
+* Lecture
+* Readings:
+  * Dourish, Paul. 2004. “Being-in-the-World": Embodied Interaction. In Where the Action Is: The Foundations of Embodied Interaction.
+  * Hayles, N. Katherine. 1999. What Does it Mean to be Posthuman? In How We Became Posthuman.
+  * Open studio.
+
+### W12: 20.11: Nonhuman Design.
+
+* Lecture
+* Readings:
+  * Smith, Nancy et al. 2017. Designing for Cohabitation: Naturecultures, Hybrids, and Decentering the Human in Design.
+  * Jonsson, Li and Lenskjold, Tau. 2014. A foray into not-quite companion species: design experiments with urban animals as significant others.
+* Open studio.
+
+### W13: 27.11: Project II Demo Day
+
+* Project II due
+* Demonstrations of Project II
