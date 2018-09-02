@@ -17,7 +17,8 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
   * Gaver, William. 2008. Designing for Homo Ludens, Still. In (Re)Searching the Digital Bauhaus.
   * Malpass, Matt. 2017. Practice. In Critical Design in Context.
   * DiSalvo, Carl. 2013. Design as Agonism. In Adversarial Design.
-* Begin and end work on [[Video Prototype]] (1 day exercise)
+* Begin work on [[Video Prototype]] (1 day exercise)
+* **Deadline: [[Video Prototype]]**
 
 ### W3: 18.09: Participation and Co-Design
     
@@ -77,7 +78,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
   * Blevis, Eli. 2007. Sustainable Interaction Design: Invention & Disposal, Renewal & Reuse
   * Roedl, David et al. 2015. Sustainable Making? Balancing Optimism and Criticism in HCI Discourse.
 * Arduino workshop 2.
-** Deadline: [[Basic Arduino]]**
+* **Deadline: [[Basic Arduino]]**
 
 ### W10: 06.11: Data and the Self
 
