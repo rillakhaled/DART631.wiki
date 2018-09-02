@@ -31,7 +31,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 ### W4: 25.09: Materials Tell Stories
 
-* **Deadline: [[Basic P5]]
+* **Deadline: [[Basic P5]]**
 * Lecture
 * Readings:
   * Buchanan, Richard. 1985. Declaration by Design: Rhetoric, Argument, and Demonstration in Design Practice.
@@ -103,5 +103,5 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 ### W13: 27.11: Project II Demo Day
 
-* Project II due
+* **Deadline: [[Project II]]**
 * Demonstrations of Project II
