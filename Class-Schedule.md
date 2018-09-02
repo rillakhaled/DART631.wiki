@@ -96,7 +96,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Readings:
   * Dourish, Paul. 2004. “Being-in-the-World": Embodied Interaction. In Where the Action Is: The Foundations of Embodied Interaction.
   * Hayles, N. Katherine. 1999. What Does it Mean to be Posthuman? In How We Became Posthuman.
-  * Open studio.
+* Open studio.
 
 ### W12: 20.11: Nonhuman Design.
 
