@@ -4,9 +4,7 @@
 
 ### [[Class Schedule]]
 
-### [[Special Topics]]
-
-### [[Assignments and project]]
+### [[Exercises and Projects]]
 
 ### [[Resources]]
 
