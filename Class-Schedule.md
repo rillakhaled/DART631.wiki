@@ -17,7 +17,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
   * Gaver, William. 2008. Designing for Homo Ludens, Still. In (Re)Searching the Digital Bauhaus.
   * Malpass, Matt. 2017. Practice. In Critical Design in Context.
   * DiSalvo, Carl. 2013. Design as Agonism. In Adversarial Design.
-* [[Video Prototype]] (1 day exercise)
+* Begin and end work on [[Video Prototype]] (1 day exercise)
 
 ### W3: 18.09: Participation and Co-Design
     
@@ -27,7 +27,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
   * Vines, John et al. 2013. Configuring participation: on how we involve people in design.
   * Leong, Tuck Wah and Iversen, Ole Sejer. 2015. Values-led Participatory Design as a Pursuit of Meaningful Alternatives.
 * P5 studio.
-* [[Basic P5]].
+* Begin work on [[Basic P5]].
 
 ### W4: 25.09: Materials Tell Stories
 
@@ -68,6 +68,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
   * Nansen, Bjorn et al. 2014. An Internet of Social Things.
   * Carroll, John. 2019. The Internet of Places: Technology, Communications and Computing.
 * Arduino workshop 1.
+* Begin work on [[Basic Arduino]]
 
 ### W9: 30.10: Sustainable Interaction Design
 
@@ -76,6 +77,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
   * Blevis, Eli. 2007. Sustainable Interaction Design: Invention & Disposal, Renewal & Reuse
   * Roedl, David et al. 2015. Sustainable Making? Balancing Optimism and Criticism in HCI Discourse.
 * Arduino workshop 2.
+** Deadline: [[Basic Arduino]]**
 
 ### W10: 06.11: Data and the Self
 
@@ -84,9 +86,11 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
   *  Crawford, Kate. 2015. Our metrics, ourselves: A hundred years of self-tracking from the weight scale to the wrist wearable device.
   *  Sharon, Tamar and Zandbergen, Dorian. 2017. From data fetishism to quantifying selves: Self-tracking practices and the other values of data.
 * Data visualisation studio.
+* Begin work on [[Data visualisation]]
 
 ### W11: 13.11: Embodiment.
 
+* **Deadline: [[Data Visualisation]]**
 * Lecture
 * Readings:
   * Dourish, Paul. 2004. “Being-in-the-World": Embodied Interaction. In Where the Action Is: The Foundations of Embodied Interaction.
