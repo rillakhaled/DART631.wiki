@@ -17,7 +17,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
   * Gaver, William. 2008. Designing for Homo Ludens, Still. In (Re)Searching the Digital Bauhaus.
   * Malpass, Matt. 2017. Practice. In Critical Design in Context.
   * DiSalvo, Carl. 2013. Design as Agonism. In Adversarial Design.
-* [[Video Prototype]].
+* [[Video Prototype]] (1 day exercise)
 
 ### W3: 18.09: Participation and Co-Design
     
@@ -31,6 +31,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 ### W4: 25.09: Materials Tell Stories
 
+* **Deadline: [[Basic P5]]
 * Lecture
 * Readings:
   * Buchanan, Richard. 1985. Declaration by Design: Rhetoric, Argument, and Demonstration in Design Practice.
@@ -57,7 +58,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 ### W7: 16.10: Project I Demo Day
 
-* Project I due
+* **Deadline: [[Project I]]**
 * Demonstrations of Project I
 
 ### W8: 23.10: The Internet of Things
