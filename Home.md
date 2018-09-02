@@ -4,8 +4,6 @@
 
 ### [[Class Schedule]]
 
-### [[Exercises and Projects]]
-
 ### [[Resources]]
 
 ### Contact
