@@ -56,9 +56,9 @@ DART 631 draws on a seminar course approach. This means each of the weekly readi
 
 * Summarise its salient points (max. 7 mins – you all should have read the papers already)
 * Relate the reading to 
-** found examples (any form of media), preferably fresh ones 
-** cultural movements and phenomena (historical or present-day)
-** your own practice
+  * found examples (any form of media), preferably fresh ones 
+  * cultural movements and phenomena (historical or present-day)
+  * your own practice
 * Lead and guide a discussion stemming from your presentation (come equipped with about three good discussion openers and questions that build off of the paper)
 
 Plan for your mini seminar to last approx. 20 minutes. Your mini seminar counts towards your final grade.
@@ -110,21 +110,17 @@ All work/research related to DART 631 must be conducted in accordance with the u
 
 | | Dates| Weight |
 | ------------- |-------------| -----:|
-|**Assignment**| | |
-| [[Image Processing]] | 23.01 | 4% |
-| [[Rando Video]] | 06.02 | 4% |
-| [[Forceful]] | 27.02 | 4% |
-| [[Particles Everywhere]] | 21.03 | 4% |
+|**Exercise**| | |
+| [[Video Prototype]] | 11.09 | 2.5% |
+| [[Basic P5]] | 25.09 | 2.5% |
+| [[Basic Arduino]] | 30.10 | 2.5% |
+| [[Data visualisation]] | 6.11 | 2.5% |
 | **Project** | | |
-| [[50 Ideas]] | 16.01 | 3% |
-| [[Research Evidence and UML Diagram]] | 30.01 | 10% |
-| [[Initial Prototype]] + presentation + artist's statement| 06.03 | 15% |
-| [[Final Prototype]] + artist's statement| 17.04 | 40% |
+| [[Project I]] | 16.10 | 30% |
+| [[Project II]] | 27.11 | 40% |
 | **Participation** | Throughout | 20% |
 
-NB: For the short assignments, we are using a "best of 3" system, with each of those 3 best assignments worth 4%.
-
-Participation includes: presence, special topic presentation, contribution in class (questions, helping others, class wiki contributions).
+Participation includes: presence, paper presentations, contribution in class (insightful additions to class conversations, questions, helping others, class wiki contributions).
 
 		
 
