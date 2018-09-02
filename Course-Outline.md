@@ -163,8 +163,3 @@ The work demonstrates a minimal interpretation of the assignment.
 F: Fail
 
 The work does not fulfill the assignment’s requirements. 
-
-
-### More information
-
-For more information about general class policy in DCART, please refer to the [[DCART syllabus]].
