@@ -16,7 +16,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Lecture
 * Readings: 
   * [Gaver, William. 2008. Designing for Homo Ludens, Still. In (Re)Searching the Digital Bauhaus.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC6)
-  * Malpass, Matt. 2017. Practice. In Critical Design in Context.
+  * [Malpass, Matt. 2017. Practice. In Critical Design in Context.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC8)
   * [DiSalvo, Carl. 2013. Design as Agonism. In Adversarial Design.](http://reserves.concordia.ca/ares/ares.dll/plink?143B42F7)
 * Begin work on [[Video Prototype]] (1 day exercise)
 * **Deadline: [[Video Prototype]]**
