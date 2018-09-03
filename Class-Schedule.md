@@ -6,7 +6,6 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Values exercise
 * Lecture
 * Readings: 
-  * [Frayling, Christopher. 1994. Research in Art and Design.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC7)
   * [Harrison, Steve et al. 2007. The Three Paradigms of HCI.](http://reserves.concordia.ca/ares/ares.dll/plink?13858904
 )
 * Debate/conversation: Design is a Science
