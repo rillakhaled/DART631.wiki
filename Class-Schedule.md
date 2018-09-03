@@ -77,7 +77,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Lecture
 * Readings:
   * [Blevis, Eli. 2007. Sustainable Interaction Design: Invention & Disposal, Renewal & Reuse.](http://dl.acm.org/citation.cfm?id=1240705)
-  * Roedl, David et al. 2015. Sustainable Making? Balancing Optimism and Criticism in HCI Discourse.
+  * [Roedl, David et al. 2015. Sustainable Making? Balancing Optimism and Criticism in HCI Discourse.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC4)
 * Arduino workshop 2.
 * **Deadline: [[Basic Arduino]]**
 
