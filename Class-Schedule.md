@@ -15,7 +15,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
     
 * Lecture
 * Readings: 
-  * [Gaver, William. 2008. Designing for Homo Ludens, Still. In (Re)Searching the Digital Bauhaus.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CB7)
+  * [Gaver, William. 2008. Designing for Homo Ludens, Still. In (Re)Searching the Digital Bauhaus.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC6)
   * Malpass, Matt. 2017. Practice. In Critical Design in Context.
   * [DiSalvo, Carl. 2013. Design as Agonism. In Adversarial Design.](http://reserves.concordia.ca/ares/ares.dll/plink?143B42F7)
 * Begin work on [[Video Prototype]] (1 day exercise)
@@ -76,7 +76,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 * Lecture
 * Readings:
-  * [Blevis, Eli. 2007. Sustainable Interaction Design: Invention & Disposal, Renewal & Reuse.](http://dl.acm.org/citation.cfm?id=1240705)
+  * [Blevis, Eli. 2007. Sustainable Interaction Design: Invention & Disposal, Renewal & Reuse.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC5)
   * [Roedl, David et al. 2015. Sustainable Making? Balancing Optimism and Criticism in HCI Discourse.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC4)
 * Arduino workshop 2.
 * **Deadline: [[Basic Arduino]]**
