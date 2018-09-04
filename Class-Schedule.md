@@ -4,7 +4,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
     
 * Introduction to DART 631
 * Values exercise
-* Lecture
+* [Lecture](https://github.com/rillakhaled/DART631/blob/master/slides/L1.pdf)
 * Readings: 
   * [Harrison, Steve et al. 2007. The Three Paradigms of HCI.](http://reserves.concordia.ca/ares/ares.dll/plink?13858904)
 
