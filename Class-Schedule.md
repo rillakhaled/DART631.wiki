@@ -23,8 +23,8 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Lecture
 * Readings: 
   * [Sander, Elizabeth and Stappers, Pieter. 2008. Co-creation and the new landscapes of design.](http://0-dx.doi.org.mercury.concordia.ca/10.1080/15710880701875068)
-  * [Vines, John et al. 2013. Configuring participation: on how we involve people in design.](http://reserves.concordia.ca/ares/ares.dll/plink?138AB3DB)
-  * [Leong, Tuck Wah and Iversen, Ole Sejer. 2015. Values-led Participatory Design as a Pursuit of Meaningful Alternatives.](http://0-dx.doi.org.mercury.concordia.ca/10.1145/2838739.2838784)
+  * [Vines, John et al. 2013. Configuring participation: on how we involve people in design.](http://reserves.concordia.ca/ares/ares.dll/plink?138AB3DB) - Aboozar
+  * [Leong, Tuck Wah and Iversen, Ole Sejer. 2015. Values-led Participatory Design as a Pursuit of Meaningful Alternatives.](http://0-dx.doi.org.mercury.concordia.ca/10.1145/2838739.2838784) - Waylon
 * P5 studio.
 * Begin work on [[Basic P5]].
 
@@ -33,9 +33,9 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * **Deadline: [[Basic P5]]**
 * Lecture
 * Readings:
-  * [Buchanan, Richard. 1985. Declaration by Design: Rhetoric, Argument, and Demonstration in Design Practice.](http://0-www.jstor.org.mercury.concordia.ca/stable/1511524)
-  * [Bennett, John and Schon, Donald. 1997. Reflective Conversation with Materials: An interview with Donald Schön by John Bennett.](http://reserves.concordia.ca/ares/ares.dll/plink?138E9839)
-  * [Bogost, Ian. 2007. Procedural Rhetoric. In Persuasive Games.](http://reserves.concordia.ca/ares/ares.dll/plink?143B436C)
+  * [Buchanan, Richard. 1985. Declaration by Design: Rhetoric, Argument, and Demonstration in Design Practice.](http://0-www.jstor.org.mercury.concordia.ca/stable/1511524) - Abbie
+  * [Bennett, John and Schon, Donald. 1997. Reflective Conversation with Materials: An interview with Donald Schön by John Bennett.](http://reserves.concordia.ca/ares/ares.dll/plink?138E9839) - Firdous
+  * [Bogost, Ian. 2007. Procedural Rhetoric. In Persuasive Games.](http://reserves.concordia.ca/ares/ares.dll/plink?143B436C) - Ugo (Waylon, Cyrus)
 * P5 studio.
 
 
@@ -43,7 +43,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
  
 * Lecture
 * Readings:
-  * [Rokeby, David. 1996. Transforming Mirrors: Subjectivity and Control in Interactive Media.](http://reserves.concordia.ca/ares/ares.dll/plink?143B49F0)
+  * [Rokeby, David. 1996. Transforming Mirrors: Subjectivity and Control in Interactive Media.](http://reserves.concordia.ca/ares/ares.dll/plink?143B49F0) - Seyed
   * [Dourish, Paul. 2004. A History of Interaction. In Where the Action Is: The Foundations of Embodied Interaction.](http://reserves.concordia.ca/ares/ares.dll/plink?138D4131)
 * P5 studio.
 
@@ -52,7 +52,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Lecture
 * Readings:
   * [Bardzell, Shaowen and Bardzell, Jeffrey. 2011. Towards a feminist HCI methodology: social science, feminism, and HCI.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CB8)
-  * [Rode, Jennifer. 2011. A theoretical agenda for feminist HCI.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CB9)
+  * [Rode, Jennifer. 2011. A theoretical agenda for feminist HCI.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CB9) - Beatriz
 * P5 studio.
 
 ### W7: 16.10: Project I Demo Day
@@ -64,8 +64,8 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 * Lecture
 * Readings:
-  * [Nansen, Bjorn et al. 2014. An Internet of Social Things.](http://www.dourish.com/publications/2014/InternetOfSocialThings.pdf)
-  * Carroll, John. 2019. The Internet of Places: Technology, Communications and Computing.
+  * [Nansen, Bjorn et al. 2014. An Internet of Social Things.](http://www.dourish.com/publications/2014/InternetOfSocialThings.pdf) (Abbie)
+  * Carroll, John. 2019. The Internet of Places: Technology, Communications and Computing. (Cyrus)
 * Arduino workshop 1.
 * Begin work on [[Basic Arduino]]
 
@@ -73,8 +73,8 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 * Lecture
 * Readings:
-  * [Blevis, Eli. 2007. Sustainable Interaction Design: Invention & Disposal, Renewal & Reuse.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC5)
-  * [Roedl, David et al. 2015. Sustainable Making? Balancing Optimism and Criticism in HCI Discourse.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC4)
+  * [Blevis, Eli. 2007. Sustainable Interaction Design: Invention & Disposal, Renewal & Reuse.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC5) (Firdous)(Waylon)
+  * [Roedl, David et al. 2015. Sustainable Making? Balancing Optimism and Criticism in HCI Discourse.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC4) (Anna)(Dina)
 * Arduino workshop 2.
 * **Deadline: [[Basic Arduino]]**
 
@@ -82,8 +82,8 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 * Lecture
 * Readings:
-  *  [Crawford, Kate, et al. 2015. Our metrics, ourselves: A hundred years of self-tracking from the weight scale to the wrist wearable device.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC0)
-  *  [Sharon, Tamar and Zandbergen, Dorian. 2017. From data fetishism to quantifying selves: Self-tracking practices and the other values of data.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC1)
+  *  [Crawford, Kate, et al. 2015. Our metrics, ourselves: A hundred years of self-tracking from the weight scale to the wrist wearable device.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC0) Cyrus
+  *  [Sharon, Tamar and Zandbergen, Dorian. 2017. From data fetishism to quantifying selves: Self-tracking practices and the other values of data.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC1) (Beatriz)
 * Data visualisation studio.
 * Begin work on [[Data visualisation]]
 
@@ -92,16 +92,16 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * **Deadline: [[Data Visualisation]]**
 * Lecture
 * Readings:
-  * [Dourish, Paul. 2004. “Being-in-the-World": Embodied Interaction. In Where the Action Is: The Foundations of Embodied Interaction.](http://reserves.concordia.ca/ares/ares.dll/plink?138D3FF8)
-  * [Hayles, N. Katherine. 1999. What Does it Mean to be Posthuman? In How We Became Posthuman.](http://reserves.concordia.ca/ares/ares.dll/plink?14EEE46F)
+  * [Dourish, Paul. 2004. “Being-in-the-World": Embodied Interaction. In Where the Action Is: The Foundations of Embodied Interaction.](http://reserves.concordia.ca/ares/ares.dll/plink?138D3FF8) Seyed
+  * [Hayles, N. Katherine. 1999. What Does it Mean to be Posthuman? In How We Became Posthuman.](http://reserves.concordia.ca/ares/ares.dll/plink?14EEE46F) (Cyrus)
 * Open studio.
 
 ### W12: 20.11: Nonhuman Design.
 
 * Lecture
 * Readings:
-  * [Smith, Nancy et al. 2017. Designing for Cohabitation: Naturecultures, Hybrids, and Decentering the Human in Design.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC3)
-  * [Jonsson, Li and Lenskjold, Tau. 2014. A foray into not-quite companion species: design experiments with urban animals as significant others.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC2)
+  * [Smith, Nancy et al. 2017. Designing for Cohabitation: Naturecultures, Hybrids, and Decentering the Human in Design.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC3) 
+  * [Jonsson, Li and Lenskjold, Tau. 2014. A foray into not-quite companion species: design experiments with urban animals as significant others.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC2) (Dina)
 * Open studio.
 
 ### W13: 27.11: Project II Demo Day
