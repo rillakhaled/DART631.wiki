@@ -7,7 +7,6 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Lecture
 * Readings: 
   * [Harrison, Steve et al. 2007. The Three Paradigms of HCI.](http://reserves.concordia.ca/ares/ares.dll/plink?13858904)
-* Conversation: Design is a Science
 
 ### W2: 11.09: 2nd Wave Interaction Design
     
