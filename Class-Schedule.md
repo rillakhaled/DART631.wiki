@@ -44,7 +44,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Lecture
 * Readings:
   * [Rokeby, David. 1996. Transforming Mirrors: Subjectivity and Control in Interactive Media.](http://reserves.concordia.ca/ares/ares.dll/plink?143B49F0) - Seyed
-  * [Dourish, Paul. 2004. A History of Interaction. In Where the Action Is: The Foundations of Embodied Interaction.](http://reserves.concordia.ca/ares/ares.dll/plink?138D4131)
+  * [Dourish, Paul. 2004. A History of Interaction. In Where the Action Is: The Foundations of Embodied Interaction.](http://reserves.concordia.ca/ares/ares.dll/plink?138D4131) - Mandi
 * P5 studio.
 
 ### W6: 09.10: Feminist Interaction Design
