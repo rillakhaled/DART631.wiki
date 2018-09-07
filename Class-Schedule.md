@@ -101,7 +101,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Lecture
 * Readings:
   * [Smith, Nancy et al. 2017. Designing for Cohabitation: Naturecultures, Hybrids, and Decentering the Human in Design.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC3) 
-  * [Jonsson, Li and Lenskjold, Tau. 2014. A foray into not-quite companion species: design experiments with urban animals as significant others.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC2) (Dina)
+  * [Jonsson, Li and Lenskjold, Tau. 2014. A foray into not-quite companion species: design experiments with urban animals as significant others.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC2) - Aboozar & Dina
 * Open studio.
 
 ### W13: 27.11: Project II Demo Day
