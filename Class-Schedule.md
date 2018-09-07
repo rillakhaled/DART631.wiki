@@ -64,7 +64,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 * Lecture
 * Readings:
-  * [Nansen, Bjorn et al. 2014. An Internet of Social Things.](http://www.dourish.com/publications/2014/InternetOfSocialThings.pdf) (Abbie)
+  * [Nansen, Bjorn et al. 2014. An Internet of Social Things.](http://www.dourish.com/publications/2014/InternetOfSocialThings.pdf) - Abbie & 
   * Carroll, John. 2019. The Internet of Places: Technology, Communications and Computing. (Cyrus)
 * Arduino workshop 1.
 * Begin work on [[Basic Arduino]]
@@ -73,7 +73,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 * Lecture
 * Readings:
-  * [Blevis, Eli. 2007. Sustainable Interaction Design: Invention & Disposal, Renewal & Reuse.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC5) (Firdous)(Waylon)
+  * [Blevis, Eli. 2007. Sustainable Interaction Design: Invention & Disposal, Renewal & Reuse.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC5) - Firdous & Waylon
   * [Roedl, David et al. 2015. Sustainable Making? Balancing Optimism and Criticism in HCI Discourse.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC4) (Anna)(Dina)
 * Arduino workshop 2.
 * **Deadline: [[Basic Arduino]]**
@@ -82,8 +82,8 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 * Lecture
 * Readings:
-  *  [Crawford, Kate, et al. 2015. Our metrics, ourselves: A hundred years of self-tracking from the weight scale to the wrist wearable device.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC0) Cyrus
-  *  [Sharon, Tamar and Zandbergen, Dorian. 2017. From data fetishism to quantifying selves: Self-tracking practices and the other values of data.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC1) (Beatriz)
+  *  [Crawford, Kate, et al. 2015. Our metrics, ourselves: A hundred years of self-tracking from the weight scale to the wrist wearable device.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC0) - Cyrus
+  *  [Sharon, Tamar and Zandbergen, Dorian. 2017. From data fetishism to quantifying selves: Self-tracking practices and the other values of data.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC1) - Beatriz & Andrea
 * Data visualisation studio.
 * Begin work on [[Data visualisation]]
 
@@ -92,7 +92,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * **Deadline: [[Data Visualisation]]**
 * Lecture
 * Readings:
-  * [Dourish, Paul. 2004. “Being-in-the-World": Embodied Interaction. In Where the Action Is: The Foundations of Embodied Interaction.](http://reserves.concordia.ca/ares/ares.dll/plink?138D3FF8) Seyed
+  * [Dourish, Paul. 2004. “Being-in-the-World": Embodied Interaction. In Where the Action Is: The Foundations of Embodied Interaction.](http://reserves.concordia.ca/ares/ares.dll/plink?138D3FF8) - Seyed & 
   * [Hayles, N. Katherine. 1999. What Does it Mean to be Posthuman? In How We Became Posthuman.](http://reserves.concordia.ca/ares/ares.dll/plink?14EEE46F) (Cyrus)
 * Open studio.
 
