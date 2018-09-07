@@ -22,7 +22,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
     
 * Lecture
 * Readings: 
-  * [Sander, Elizabeth and Stappers, Pieter. 2008. Co-creation and the new landscapes of design.](http://0-dx.doi.org.mercury.concordia.ca/10.1080/15710880701875068)
+  * [Sander, Elizabeth and Stappers, Pieter. 2008. Co-creation and the new landscapes of design.](http://0-dx.doi.org.mercury.concordia.ca/10.1080/15710880701875068) - Andrea
   * [Vines, John et al. 2013. Configuring participation: on how we involve people in design.](http://reserves.concordia.ca/ares/ares.dll/plink?138AB3DB) - Aboozar
   * [Leong, Tuck Wah and Iversen, Ole Sejer. 2015. Values-led Participatory Design as a Pursuit of Meaningful Alternatives.](http://0-dx.doi.org.mercury.concordia.ca/10.1145/2838739.2838784) - Waylon
 * P5 studio.
@@ -35,7 +35,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Readings:
   * [Buchanan, Richard. 1985. Declaration by Design: Rhetoric, Argument, and Demonstration in Design Practice.](http://0-www.jstor.org.mercury.concordia.ca/stable/1511524) - Abbie
   * [Bennett, John and Schon, Donald. 1997. Reflective Conversation with Materials: An interview with Donald Schön by John Bennett.](http://reserves.concordia.ca/ares/ares.dll/plink?138E9839) - Firdous
-  * [Bogost, Ian. 2007. Procedural Rhetoric. In Persuasive Games.](http://reserves.concordia.ca/ares/ares.dll/plink?143B436C) - Ugo (Waylon, Cyrus)
+  * [Bogost, Ian. 2007. Procedural Rhetoric. In Persuasive Games.](http://reserves.concordia.ca/ares/ares.dll/plink?143B436C) - Ugo
 * P5 studio.
 
 
