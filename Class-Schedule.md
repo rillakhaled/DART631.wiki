@@ -64,7 +64,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 * Lecture
 * Readings:
-  * [Nansen, Bjorn et al. 2014. An Internet of Social Things.](http://www.dourish.com/publications/2014/InternetOfSocialThings.pdf) - Abbie & 
+  * [Nansen, Bjorn et al. 2014. An Internet of Social Things.](http://www.dourish.com/publications/2014/InternetOfSocialThings.pdf) - Abbie & Pooyan
   * Carroll, John. 2019. The Internet of Places: Technology, Communications and Computing. (Cyrus)
 * Arduino workshop 1.
 * Begin work on [[Basic Arduino]]
