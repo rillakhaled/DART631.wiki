@@ -92,7 +92,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * **Deadline: [[Data Visualisation]]**
 * Lecture
 * Readings:
-  * [Dourish, Paul. 2004. “Being-in-the-World": Embodied Interaction. In Where the Action Is: The Foundations of Embodied Interaction.](http://reserves.concordia.ca/ares/ares.dll/plink?138D3FF8) - Seyed & 
+  * [Dourish, Paul. 2004. “Being-in-the-World": Embodied Interaction. In Where the Action Is: The Foundations of Embodied Interaction.](http://reserves.concordia.ca/ares/ares.dll/plink?138D3FF8) - Seyed & Mandi
   * [Hayles, N. Katherine. 1999. What Does it Mean to be Posthuman? In How We Became Posthuman.](http://reserves.concordia.ca/ares/ares.dll/plink?14EEE46F) (Cyrus)
 * Open studio.
 
