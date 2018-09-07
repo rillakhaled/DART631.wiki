@@ -51,7 +51,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 * Lecture
 * Readings:
-  * [Bardzell, Shaowen and Bardzell, Jeffrey. 2011. Towards a feminist HCI methodology: social science, feminism, and HCI.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CB8)
+  * [Bardzell, Shaowen and Bardzell, Jeffrey. 2011. Towards a feminist HCI methodology: social science, feminism, and HCI.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CB8) - Anna
   * [Rode, Jennifer. 2011. A theoretical agenda for feminist HCI.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CB9) - Beatriz
 * P5 studio.
 
