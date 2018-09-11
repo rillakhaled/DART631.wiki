@@ -13,4 +13,6 @@ From the video prototype, we should be able to ascertain:
 I do not expect the prototype to be more than 1 min long.
 
 ## Due date and submission form
-This assignment is due by 5:15PM on Tuesday the 11th of September. Each team will show their video prototype to the class. The class will then attempt to answer the 3 points above, based on what they have seen.
+This assignment is due by 5:30PM on Tuesday the 11th of September. 
+
+At the start of next class, each team will show their video prototype to the class. The class will then attempt to answer the 3 points above, based on what they have seen.
