@@ -10,7 +10,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 ### W2: 11.09: 2nd Wave Interaction Design
     
-* Lecture
+* [Lecture](https://github.com/rillakhaled/DART631/blob/master/slides/L2.pdf)
 * Readings: 
   * [Gaver, William. 2008. Designing for Homo Ludens, Still. In (Re)Searching the Digital Bauhaus.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC6) - Rodrigo
   * [Malpass, Matt. 2017. Practice. In Critical Design in Context.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC8) - Pooyan
