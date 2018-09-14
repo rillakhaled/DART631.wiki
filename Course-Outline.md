@@ -9,7 +9,7 @@ Office hours: (TBA), EV 6.743
 
 What does it mean to be human in a world in which computational technology is enmeshed with every aspect of life? And what do we need to know to design for the humans (and nonhumans) who live here? In DART 631, students are introduced to philosophies, values, methods, and techniques that inform the broad discipline of interaction design. DART 631 examines epistemologies of technology and interaction design and how they collide with conceptions of the self, the body, gender, interspecies interactions, and more.
 
-In tandem with theoretical explorations, DART 631 invites students to reflect on designing with and for humans, with and through computational technology. Students will be introduced to basic programming in Javascript (P5), data visualization, and tangible computing (Arduino). 
+In tandem with theoretical explorations, DART 631 invites students to reflect on designing with and for humans, with and through computational technology. Students will be introduced to basic programming in Processing and tangible computing (Arduino), alongside prototyping approaches.
 
 Along the course of the semester, students will undertake two projects, demonstrating technical skills they have obtained in class as well as expressing critical perspectives on interaction design in the form of designed artifacts.
 
