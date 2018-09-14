@@ -20,7 +20,7 @@ By the end of this course, you should be able to:
 
 1. Characterise broad tendencies in contemporary interaction design research, trends, and discourse. 
 1. Extrapolate and reflect on interaction design theory via design experiments.
-1. Create simple examples of functional computational media in JavaScript, Arduino, or some other appropriate platform/language.
+1. Create simple examples of functional interactive media in Processing, Arduino, or some other appropriate platform/language, as well as experience prototypes (video prototypes and wireframes)
 1. Communicate a critical point of view on interaction design in the form of designed artifact. 
 
 
@@ -111,13 +111,13 @@ All work/research related to DART 631 must be conducted in accordance with the u
 | | Dates| Weight |
 | ------------- |-------------| -----:|
 |**Exercise**| | |
-| [[Video Prototype]] | 11.09 | 2.5% |
-| [[Basic P5]] | 25.09 | 2.5% |
+| [[Video Prototype]] | 11.09 | 2.5% | 
+| [[Basic Balsamiq]] | 25.09 | 2.5% |
+| [[Basic Processing]] | 02.10 | 2.5% |
 | [[Basic Arduino]] | 30.10 | 2.5% |
-| [[Data visualisation]] | 6.11 | 2.5% |
 | **Project** | | |
-| [[Project I]] | 16.10 | 30% |
-| [[Project II]] | 27.11 | 40% |
+| [[Project I]] | 16.10 | 25% |
+| [[Project II]] | 27.11 | 45% |
 | **Participation** | Throughout | 20% |
 
 Participation includes: presence, paper presentations, contribution in class (insightful additions to class conversations, questions, helping others, class wiki contributions).
