@@ -25,27 +25,31 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
   * [Sander, Elizabeth and Stappers, Pieter. 2008. Co-creation and the new landscapes of design.](http://0-dx.doi.org.mercury.concordia.ca/10.1080/15710880701875068) - Andrea
   * [Vines, John et al. 2013. Configuring participation: on how we involve people in design.](http://reserves.concordia.ca/ares/ares.dll/plink?138AB3DB) - Aboozar
   * [Leong, Tuck Wah and Iversen, Ole Sejer. 2015. Values-led Participatory Design as a Pursuit of Meaningful Alternatives.](http://0-dx.doi.org.mercury.concordia.ca/10.1145/2838739.2838784) - Waylon
-* P5 studio.
-* Begin work on [[Basic P5]].
+* Balsamiq studio.
+* Begin work on [[Basic Balsamiq]].
 
 ### W4: 25.09: Materials Tell Stories
 
-* **Deadline: [[Basic P5]]**
+* **Deadline: [[Basic Balsamiq]]**
 * Lecture
 * Readings:
   * [Buchanan, Richard. 1985. Declaration by Design: Rhetoric, Argument, and Demonstration in Design Practice.](http://0-www.jstor.org.mercury.concordia.ca/stable/1511524) - Abbie
   * [Bennett, John and Schon, Donald. 1997. Reflective Conversation with Materials: An interview with Donald Schön by John Bennett.](http://reserves.concordia.ca/ares/ares.dll/plink?138E9839) - Firdous
   * [Bogost, Ian. 2007. Procedural Rhetoric. In Persuasive Games.](http://reserves.concordia.ca/ares/ares.dll/plink?143B436C) - Ugo
-* P5 studio.
+* Processing studio I.
+* Begin work on [[Basic Processing]].
+
+### Special event 27.09: Women and Homelessness symposium
 
 
 ### W5: 02.10: Interaction and Interactivity
- 
+
+* **Deadline: [[Basic Processing]]**
 * Lecture
 * Readings:
   * [Rokeby, David. 1996. Transforming Mirrors: Subjectivity and Control in Interactive Media.](http://reserves.concordia.ca/ares/ares.dll/plink?143B49F0) - Seyed
   * [Dourish, Paul. 2004. A History of Interaction. In Where the Action Is: The Foundations of Embodied Interaction.](http://reserves.concordia.ca/ares/ares.dll/plink?138D4131) - Mandi
-* P5 studio.
+* Processing studio II.
 
 ### W6: 09.10: Feminist Interaction Design
 
@@ -53,7 +57,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Readings:
   * [Bardzell, Shaowen and Bardzell, Jeffrey. 2011. Towards a feminist HCI methodology: social science, feminism, and HCI.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CB8) - Anna
   * [Rode, Jennifer. 2011. A theoretical agenda for feminist HCI.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CB9) - Beatriz
-* P5 studio.
+* Processing studio III.
 
 ### W7: 16.10: Project I Demo Day
 
@@ -66,7 +70,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Readings:
   * [Nansen, Bjorn et al. 2014. An Internet of Social Things.](http://www.dourish.com/publications/2014/InternetOfSocialThings.pdf) - Abbie & Pooyan
   * Carroll, John. 2019. The Internet of Places: Technology, Communications and Computing. - Katrina
-* Arduino workshop 1.
+* Arduino workshop I.
 * Begin work on [[Basic Arduino]]
 
 ### W9: 30.10: Sustainable Interaction Design
@@ -75,7 +79,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Readings:
   * [Blevis, Eli. 2007. Sustainable Interaction Design: Invention & Disposal, Renewal & Reuse.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC5) - Firdous & Waylon
   * [Roedl, David et al. 2015. Sustainable Making? Balancing Optimism and Criticism in HCI Discourse.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC4) - Anna
-* Arduino workshop 2.
+* Arduino workshop II.
 * **Deadline: [[Basic Arduino]]**
 
 ### W10: 06.11: Data and the Self
@@ -84,12 +88,10 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Readings:
   *  [Crawford, Kate, et al. 2015. Our metrics, ourselves: A hundred years of self-tracking from the weight scale to the wrist wearable device.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC0) - Cyrus
   *  [Sharon, Tamar and Zandbergen, Dorian. 2017. From data fetishism to quantifying selves: Self-tracking practices and the other values of data.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC1) - Beatriz & Andrea
-* Data visualisation studio.
-* Begin work on [[Data visualisation]]
+* Open studio
 
 ### W11: 13.11: Embodiment.
 
-* **Deadline: [[Data Visualisation]]**
 * Lecture
 * Readings:
   * [Dourish, Paul. 2004. “Being-in-the-World": Embodied Interaction. In Where the Action Is: The Foundations of Embodied Interaction.](http://reserves.concordia.ca/ares/ares.dll/plink?138D3FF8) - Seyed & Mandi
