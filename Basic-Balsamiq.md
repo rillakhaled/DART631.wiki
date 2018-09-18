@@ -1,4 +1,4 @@
-[Balsamiq](https://balsamiq.com/) is a lo-fi wireframing tool that lets you rapidly create early prototypes. The idea is to communicate functionality, features, and flow as opposed to explicit visual design. You can download it [here](https://balsamiq.com/). 
+[Balsamiq](https://balsamiq.com/) is a lo-fi wireframing tool that lets you rapidly create early prototypes, not dissimilar to the look on a pen-and-paper sketch (but hopefully, more quickly and more easily). The idea is to communicate functionality, features, and flow as opposed to explicit visual design. You can download it [here](https://balsamiq.com/). 
 
 There are some [excellent (and short) tutorials for it](https://support.balsamiq.com/tutorials/).
 
