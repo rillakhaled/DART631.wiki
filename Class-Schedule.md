@@ -35,7 +35,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Readings:
   * [Buchanan, Richard. 1985. Declaration by Design: Rhetoric, Argument, and Demonstration in Design Practice.](http://0-www.jstor.org.mercury.concordia.ca/stable/1511524) - Abbie
   * [Bennett, John and Schon, Donald. 1997. Reflective Conversation with Materials: An interview with Donald Schön by John Bennett.](http://reserves.concordia.ca/ares/ares.dll/plink?138E9839) - Firdous
-  * [Bogost, Ian. 2007. Procedural Rhetoric. In Persuasive Games.](http://reserves.concordia.ca/ares/ares.dll/plink?143B436C) - Ugo
+  * [Bogost, Ian. 2007. Procedural Rhetoric. In Persuasive Games.](http://reserves.concordia.ca/ares/ares.dll/plink?143B436C) - Ugo. NB: read from bottom of p.28 - p.64. Obviously if you are very keen, reading the whole chapter will give you more context but 28-64 covers what is key for understanding rhetoric in digital games.
 * Processing studio I.
 * Begin work on [[Basic Processing]].
 
