@@ -20,7 +20,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 ### W3: 18.09: Participation and Co-Design
     
-* Lecture
+* [Lecture](https://github.com/rillakhaled/DART631/blob/master/slides/L3.pdf)
 * Readings: 
   * [Sander, Elizabeth and Stappers, Pieter. 2008. Co-creation and the new landscapes of design.](http://0-dx.doi.org.mercury.concordia.ca/10.1080/15710880701875068) - Andrea
   * [Vines, John et al. 2013. Configuring participation: on how we involve people in design.](http://reserves.concordia.ca/ares/ares.dll/plink?138AB3DB) - Aboozar
