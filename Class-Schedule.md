@@ -87,7 +87,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Lecture
 * Readings:
   *  [Crawford, Kate, et al. 2015. Our metrics, ourselves: A hundred years of self-tracking from the weight scale to the wrist wearable device.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC0) - Cyrus
-  *  [Sharon, Tamar and Zandbergen, Dorian. 2017. From data fetishism to quantifying selves: Self-tracking practices and the other values of data.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC1) - Beatriz & Andrea
+  *  [Sharon, Tamar and Zandbergen, Dorian. 2017. From data fetishism to quantifying selves: Self-tracking practices and the other values of data.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC1) - Beatriz
 * Open studio
 
 ### W11: 13.11: Embodiment.
@@ -103,7 +103,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 * Lecture
 * Readings:
   * [Smith, Nancy et al. 2017. Designing for Cohabitation: Naturecultures, Hybrids, and Decentering the Human in Design.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC3) - Rodrigo & Katrina
-  * [Jonsson, Li and Lenskjold, Tau. 2014. A foray into not-quite companion species: design experiments with urban animals as significant others.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC2) - Aboozar
+  * [Jonsson, Li and Lenskjold, Tau. 2014. A foray into not-quite companion species: design experiments with urban animals as significant others.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC2) - Andrea
 * Open studio.
 
 ### W13: 27.11: Project II Demo Day
