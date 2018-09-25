@@ -4,6 +4,10 @@
 
 [Balsamiq documentation](https://docs.balsamiq.com/)
 
+## JavaScript
+
+[Eloquent JavaScript (textbook by Marijn Haverbeke)](https://eloquentjavascript.net/) 
+
 ## Processing
 
 [Processing](https://processing.org/)
