@@ -8,6 +8,8 @@
 
 [Eloquent JavaScript (textbook by Marijn Haverbeke)](https://eloquentjavascript.net/) 
 
+[p5.js](https://p5js.org/)
+
 ## Processing
 
 [Processing](https://processing.org/)
