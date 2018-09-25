@@ -37,7 +37,6 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
   * [Bennett, John and Schon, Donald. 1997. Reflective Conversation with Materials: An interview with Donald Schön by John Bennett.](http://reserves.concordia.ca/ares/ares.dll/plink?138E9839) - Firdous
   * [Bogost, Ian. 2007. Procedural Rhetoric. In Persuasive Games.](http://reserves.concordia.ca/ares/ares.dll/plink?143B436C) - Ugo. NB: read from bottom of p.28 - p.64. Obviously if you are very keen, reading the whole chapter will give you more context but 28-64 covers what is key for understanding rhetoric in digital games.
 * Processing studio I.
-* Begin work on [[Basic Processing]].
 * NB: there is a Touch Designer 2 week course coming up at Concordia - more details [here](https://slab.concordia.ca/td-workshop/).
 
 ### Special event 27.09: Women and Homelessness symposium
@@ -53,15 +52,17 @@ We will meet outside our regular classroom at 1:50pm and make our way over to th
 
 ### W5: 02.10: Interaction and Interactivity
 
-* **Deadline: [[Basic Processing]]**
 * Lecture
 * Readings:
   * [Rokeby, David. 1996. Transforming Mirrors: Subjectivity and Control in Interactive Media.](http://reserves.concordia.ca/ares/ares.dll/plink?143B49F0) - Seyed
   * [Dourish, Paul. 2004. A History of Interaction. In Where the Action Is: The Foundations of Embodied Interaction.](http://reserves.concordia.ca/ares/ares.dll/plink?138D4131) - Mandi
 * Processing studio II.
+* Begin work on [[Basic Processing]].
+
 
 ### W6: 09.10: Feminist Interaction Design
 
+* **Deadline: [[Basic Processing]]**
 * Lecture
 * Readings:
   * [Bardzell, Shaowen and Bardzell, Jeffrey. 2011. Towards a feminist HCI methodology: social science, feminism, and HCI.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CB8) - Anna
