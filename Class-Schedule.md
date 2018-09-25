@@ -43,6 +43,8 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 The website for this event is [here](http://www.concordia.ca/finearts/research/urban-futures/events/women-homelessness.html). While it runs all day, we will attend between 2-4pm, during the roundtable activities portion of the day.
 
+The roundtable activities, composed of a mix of academic representatives and community members, will provoke discussion on key factors related to women experiencing homelessness. The objective of these activities is to identify concrete actions leading to policy influence and improving the response to homelessness in Montreal. Your role is to bring your designerly perspectives to the conversation, and to start imagining what kind of app women experiencing homelessness might use to connect them to opportunities. This will form the research basis of your first project, so participate in the conversation, ask questions, and take notes on everything that might influence the design of an app. 
+
 We will meet outside our regular classroom at 1:50pm and make our way over to the location of the symposium: 9th floor of the John Molson Building (JMSB).
  
 
