@@ -41,6 +41,10 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 
 ### Special event 27.09: Women and Homelessness symposium
 
+The website for this event is [here](http://www.concordia.ca/finearts/research/urban-futures/events/women-homelessness.html). While it runs all day, we will attend between 2-4pm, during the roundtable activities portion of the day.
+
+We will meet outside our regular classroom at 1:50pm and make our way over to the location of the symposium: 9th floor of the John Molson Building (JMSB).
+ 
 
 ### W5: 02.10: Interaction and Interactivity
 
