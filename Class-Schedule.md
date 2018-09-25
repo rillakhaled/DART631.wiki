@@ -38,6 +38,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
   * [Bogost, Ian. 2007. Procedural Rhetoric. In Persuasive Games.](http://reserves.concordia.ca/ares/ares.dll/plink?143B436C) - Ugo. NB: read from bottom of p.28 - p.64. Obviously if you are very keen, reading the whole chapter will give you more context but 28-64 covers what is key for understanding rhetoric in digital games.
 * Processing studio I.
 * Begin work on [[Basic Processing]].
+* NB: there is a Touch Designer 2 week course coming up at Concordia - more details [here](https://slab.concordia.ca/td-workshop/).
 
 ### Special event 27.09: Women and Homelessness symposium
 
