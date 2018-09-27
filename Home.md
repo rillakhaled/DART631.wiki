@@ -8,4 +8,4 @@
 
 ### Contact
 
-Questions? Comments? Write to Rilla: rilla.khaled@concordia.ca or visit during office hours (TBA), EV 6.743
+Questions? Comments? Write to Rilla: rilla.khaled@concordia.ca or visit during office hours Thursday 2-4pm, EV 6.743
