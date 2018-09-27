@@ -2,7 +2,7 @@ Time: Tuesday 1:30pm – 5:30pm
 Location: EV 6.735 
 Instructor: Rilla Khaled  
 Email: rilla.khaled@concordia.ca  
-Office hours: (TBA), EV 6.743
+Office hours: Thursday 2-4pm, EV 6.743
 
 
 ### Description
