@@ -31,7 +31,7 @@ This is a tentative plan for what we will do over the next 13 weeks. Keep checki
 ### W4: 25.09: Materials Tell Stories
 
 * **Deadline: [[Basic Balsamiq]]**
-* Lecture
+* [Lecture](https://github.com/rillakhaled/DART631/blob/master/slides/L4.pdf)
 * Readings:
   * [Buchanan, Richard. 1985. Declaration by Design: Rhetoric, Argument, and Demonstration in Design Practice.](http://0-www.jstor.org.mercury.concordia.ca/stable/1511524) - Abbie
   * [Bennett, John and Schon, Donald. 1997. Reflective Conversation with Materials: An interview with Donald Schön by John Bennett.](http://reserves.concordia.ca/ares/ares.dll/plink?138E9839) - Firdous
