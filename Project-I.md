@@ -1,7 +1,8 @@
-## The Task
+# Women and Homelessness: App design
 
 There are very few apps worldwide for people experiencing homelessness, and none for women in a local context.
 
+## The Task
 Based on the activities and conversation experienced during the Women and Homelessness: Vectors of Invisibility symposium, **I want you to design an app for women experiencing homelessness** that:
 
 * Addresses needs of this group: which needs?
