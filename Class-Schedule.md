@@ -52,17 +52,16 @@ We will meet outside our regular classroom at 1:50pm and make our way over to th
 
 ### W5: 02.10: Interaction and Interactivity
 
+* [[Project I]] goes out.
 * Lecture
 * Readings:
   * [Rokeby, David. 1996. Transforming Mirrors: Subjectivity and Control in Interactive Media.](http://reserves.concordia.ca/ares/ares.dll/plink?143B49F0) - Seyed
   * [Dourish, Paul. 2004. A History of Interaction. In Where the Action Is: The Foundations of Embodied Interaction.](http://reserves.concordia.ca/ares/ares.dll/plink?138D4131) - Mandi
 * Processing studio II.
-* Begin work on [[Basic Processing]].
 
 
 ### W6: 09.10: Feminist Interaction Design
 
-* **Deadline: [[Basic Processing]]**
 * Lecture
 * Readings:
   * [Bardzell, Shaowen and Bardzell, Jeffrey. 2011. Towards a feminist HCI methodology: social science, feminism, and HCI.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CB8) - Anna
