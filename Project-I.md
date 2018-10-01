@@ -21,7 +21,7 @@ It is crucial that your design takes into consideration:
     * organisation - organisation
 * distribution of the app
 
-If you are new to programming, I recommend you tackle this assignment in Balsamiq, by developing a wireframe of your app. In your wireframe, you are to include all of the major screens of your app, along with representations of how the interactivity functions.
+If you are new to programming, I recommend you tackle this assignment in Balsamiq, by developing a wireframe of your app. In your wireframe, you are to include all of the major screens and features of your app, along with linked click-through representations of how the features work (i.e. express the interactivity).
 
 If you are an old hand at programming, you can either tackle this in Balsamiq or I invite you to develop a functional slice of this app in whatever programming environment you like.
 
