@@ -113,7 +113,7 @@ All work/research related to DART 631 must be conducted in accordance with the u
 |**Exercise**| | |
 | [[Video Prototype]] | 11.09 | 2.5% | 
 | [[Basic Balsamiq]] | 25.09 | 2.5% |
-| [[Basic Processing]] | 02.10 | 2.5% |
+| [[Processing TBA]] | ?? | 2.5% |
 | [[Basic Arduino]] | 30.10 | 2.5% |
 | **Project** | | |
 | [[Project I]] | 16.10 | 25% |
