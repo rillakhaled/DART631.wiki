@@ -3,7 +3,7 @@
 There are very few apps worldwide for people experiencing homelessness, and none for women in a local context.
 
 ## The Task
-Based on the activities and conversation experienced during the Women and Homelessness: Vectors of Invisibility symposium, **I want you to design an app for women experiencing homelessness** that:
+Based on the activities and conversation experienced during the Women and Homelessness: Vectors of Invisibility symposium, and potentially also the [audio of Women and Homelessness symposium in the morning](https://drive.google.com/drive/folders/1brwHLWVGMZKTHL9G4SlwZQ6yWAVsYLau) **I want you to design an app for women experiencing homelessness** that:
 
 * Addresses needs of this group: which needs?
 * Addresses forms of invisibility faced by this group (invisibility might refer to incomplete information or status or any of the other vectors you learned about): which invisibilities?
