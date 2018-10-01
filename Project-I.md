@@ -1,0 +1,39 @@
+##The Task
+
+There are very few apps worldwide for people experiencing homelessness, and none for women in a local context.
+
+Based on the activities and conversation experienced during the Women and Homelessness: Vectors of Invisibility symposium, I want you to design an app for women experiencing homelessness that:
+
+* Addresses needs of this group: which needs?
+* Addresses forms of invisibility faced by this group (invisibility might refer to incomplete information or status or any of the other vectors you learned about): which invisibilities?
+* Makes opportunities visible: which opportunities?
+
+Design decisions always involve trade-offs and wicked problems. You could just design this as a sort of airbnb for women experiencing homelessness, however that would create it’s own set of complications. 
+
+It is crucial that your design takes into consideration:
+
+* safety
+* dignity
+* concerns about privacy, confidentiality, and information sharing:
+    * individual - individual
+    * individual - organization
+    * organisation - organisation
+* distribution of the app
+
+If you are new to programming, I recommend you tackle this assignment in Balsamiq, by developing a wireframe of your app. In your wireframe, you are to include all of the major screens of your app, along with representations of how the interactivity functions.
+
+If you are an old hand at programming, you can either tackle this in Balsamiq or I invite you to develop a functional slice of this app in whatever programming environment you like.
+
+Accompanying your app/app wireframe, you are to include an approx. 1500 word essay motivating your app’s design. In particular, it should establish the needs, invisibilities, and opportunities you are designing for, how you have designed for safety, dignity, and concerns around privacy, confidentiality and information sharing, how the app is distributed, and explore the wicked problems you have worked through in making design decisions.
+
+A structure that you may find helpful in thinking through how to write the essay is:
+
+* Problem framing: The context in which your app design is motivated, based on your evidence from the symposium
+* Problem setting: What elements of the problem space you choose to prioritize and focus on, based on your evidence from the symposium
+* A walk through of the design that explains and justifies the features 
+* Reflections, wicked problems, trade-offs
+
+
+
+
+
