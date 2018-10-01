@@ -2,7 +2,7 @@
 
 There are very few apps worldwide for people experiencing homelessness, and none for women in a local context.
 
-Based on the activities and conversation experienced during the Women and Homelessness: Vectors of Invisibility symposium, I want you to design an app for women experiencing homelessness that:
+Based on the activities and conversation experienced during the Women and Homelessness: Vectors of Invisibility symposium, **I want you to design an app for women experiencing homelessness** that:
 
 * Addresses needs of this group: which needs?
 * Addresses forms of invisibility faced by this group (invisibility might refer to incomplete information or status or any of the other vectors you learned about): which invisibilities?
@@ -24,7 +24,7 @@ If you are new to programming, I recommend you tackle this assignment in Balsami
 
 If you are an old hand at programming, you can either tackle this in Balsamiq or I invite you to develop a functional slice of this app in whatever programming environment you like.
 
-Accompanying your app/app wireframe, you are to include an approx. 1500 word essay motivating your app’s design. In particular, it should establish the needs, invisibilities, and opportunities you are designing for, how you have designed for safety, dignity, and concerns around privacy, confidentiality and information sharing, how the app is distributed, and explore the wicked problems you have worked through in making design decisions.
+Accompanying your app/app wireframe, you are to **include an approx. 1500 word essay motivating your app’s design**. In particular, it should establish the needs, invisibilities, and opportunities you are designing for, how you have designed for safety, dignity, and concerns around privacy, confidentiality and information sharing, how the app is distributed, and explore the wicked problems you have worked through in making design decisions.
 
 A structure that you may find helpful in thinking through how to write the essay is:
 
@@ -33,13 +33,13 @@ A structure that you may find helpful in thinking through how to write the essay
 * A walk through of the design that explains and justifies the features 
 * Reflections, wicked problems, trade-offs
 
-On the day this project is due, you are also to prepare a presentation of 5-10 minutes to share with the class, where you explain your design motivations and app design to us, and also demonstrate its features and interactivity. Following this there will be around 5 minutes of feedback/crit/responses from the class.
+On the day this project is due, you are also to **prepare a presentation of 5-10 minutes to share with the class**, where you explain your design motivations and app design to us, and also demonstrate its features and interactivity. Following this there will be around 5 minutes of feedback/crit/responses from the class.
 
 
 ## Due date and submission form
 This assignment is due by 1:30pm on Tuesday the 16th of October. We will run through the presentations during the class. Please submit your app/app wireframe files and essays to me via email.
 
+This assignment is worth 25% of your final grade.
 
-
-
-
+App/wireframe: 15%
+Essay: 10%
