@@ -8,7 +8,7 @@ Based on the activities and conversation experienced during the Women and Homele
 * Addresses forms of invisibility faced by this group (invisibility might refer to incomplete information or status or any of the other vectors you learned about): which invisibilities?
 * Makes opportunities visible: which opportunities?
 
-Design decisions always involve trade-offs and wicked problems. You could just design this as a sort of airbnb for women experiencing homelessness, however that would create it’s own set of complications. 
+Design decisions always involve trade-offs and wicked problems. You could just design this as a sort of airbnb for women experiencing homelessness, however that would create its own set of complications. 
 
 It is crucial that your design takes into consideration:
 
@@ -32,6 +32,12 @@ A structure that you may find helpful in thinking through how to write the essay
 * Problem setting: What elements of the problem space you choose to prioritize and focus on, based on your evidence from the symposium
 * A walk through of the design that explains and justifies the features 
 * Reflections, wicked problems, trade-offs
+
+On the day this project is due, you are also to prepare a presentation of 5-10 minutes to share with the class, where you explain your design motivations and app design to us, and also demonstrate its features and interactivity. Following this there will be around 5 minutes of feedback/crit/responses from the class.
+
+
+## Due date and submission form
+This assignment is due by 1:30pm on Tuesday the 16th of October. We will run through the presentations during the class. Please submit your app/app wireframe files and essays to me via email.
 
 
 
