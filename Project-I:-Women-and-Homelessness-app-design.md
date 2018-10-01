@@ -39,7 +39,8 @@ On the day this project is due, you are also to **prepare a presentation of 5-10
 ## Due date and submission form
 This assignment is due by 1:30pm on Tuesday the 16th of October. We will run through the presentations during the class. Please submit your app/app wireframe files and essays to me via email.
 
-This assignment is worth 25% of your final grade.
+## Grade weighting
+This project is worth 25% of your final grade.
 
-App/wireframe: 15%
-Essay: 10%
+* App/wireframe: 15%
+* Essay: 10%
