@@ -55,7 +55,7 @@ We will meet outside our regular classroom at 1:50pm and make our way over to th
 * Readings:
   * [Rokeby, David. 1996. Transforming Mirrors: Subjectivity and Control in Interactive Media.](http://reserves.concordia.ca/ares/ares.dll/plink?143B49F0) - Seyed
   * [Dourish, Paul. 2004. A History of Interaction. In Where the Action Is: The Foundations of Embodied Interaction.](http://reserves.concordia.ca/ares/ares.dll/plink?138D4131) - Mandi
-* Lecture: Processing studio II.
+* [Lecture: Processing studio II](https://github.com/rillakhaled/DART631/blob/master/slides/L5.pdf).
 
 
 ### W6: 09.10: Feminist Interaction Design
