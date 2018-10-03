@@ -9,6 +9,8 @@ Based on the activities and conversation experienced during the Women and Homele
 * Addresses forms of invisibility faced by this group (invisibility might refer to incomplete information or status or any of the other vectors you learned about): which invisibilities?
 * Makes opportunities visible: which opportunities?
 
+[List of questions we are asking the organisers of the event]
+
 Design decisions always involve trade-offs and wicked problems. You could just design this as a sort of airbnb for women experiencing homelessness, however that would create its own set of complications. 
 
 It is crucial that your design takes into consideration:
