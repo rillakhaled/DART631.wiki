@@ -63,7 +63,7 @@ We will meet outside our regular classroom at 1:50pm and make our way over to th
 * Readings:
   * [Bardzell, Shaowen and Bardzell, Jeffrey. 2011. Towards a feminist HCI methodology: social science, feminism, and HCI.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CB8) - Anna
   * [Rode, Jennifer. 2011. A theoretical agenda for feminist HCI.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CB9) - Beatriz
-* Lecture: Processing studio III.
+* [Lecture: Processing studio III](https://github.com/rillakhaled/DART631/blob/master/slides/L6.pdf)
 
 ### W7: 16.10: Project I Demo Day
 
