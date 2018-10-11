@@ -39,8 +39,8 @@ A structure that you may find helpful in thinking through how to write the essay
 On the day the design work for the project is due, you are also to **prepare a presentation of 5-10 minutes to share with the class**, where you explain your design motivations and app design to us, and also demonstrate its features and interactivity. Following this there will be around 5 minutes of feedback/crit/responses from the class.
 
 ## Due dates and submission form
-* The **design work for this assignment is due by 1:30pm on Tuesday the 16th of October** . We will run through the presentations during the class. Please submit your app/app wireframe files via email.
-* The essay is due the next day by 11:59pm on Wednesday the 17th of October. Submit the essay via email.
+* The **design work for this assignment is due by 1:30pm on Tuesday the 16th of October**. We will run through the presentations during the class. Please submit your app/app wireframe files via email.
+* The **essay is due the next day by 11:59pm on Wednesday the 17th of October**. Submit the essay via email.
 
 ## Grade weighting
 This project is worth 25% of your final grade.
