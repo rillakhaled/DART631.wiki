@@ -75,8 +75,8 @@ We will meet outside our regular classroom at 1:50pm and make our way over to th
 * Lecture
 * Readings:
   * [Nansen, Bjorn et al. 2014. An Internet of Social Things.](http://www.dourish.com/publications/2014/InternetOfSocialThings.pdf) - Abbie & Pooyan
-  * Mennicken, Sarah et al. 2016. “It’s like living with a friendly stranger”: Perceptions of
-Personality Traits in a Smart Home. - Katrina
+  * [Mennicken, Sarah et al. 2016. “It’s like living with a friendly stranger”: Perceptions of
+Personality Traits in a Smart Home.](https://dl.acm.org/citation.cfm?id=2971757) - Katrina
 * Arduino workshop I.
 * Begin work on [[Basic Arduino]]
 
