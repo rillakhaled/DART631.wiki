@@ -116,7 +116,7 @@ All work/research related to DART 631 must be conducted in accordance with the u
 | [[Processing TBA]] | ?? | 2.5% |
 | [[Basic Arduino]] | 30.10 | 2.5% |
 | **Project** | | |
-| [[Project I]] | 16.10 | 25% |
+| [[Project I]] | 16.10 & 17.10 | 15% + 10% |
 | [[Project II]] | 27.11 | 45% |
 | **Participation** | Throughout | 20% |
 
