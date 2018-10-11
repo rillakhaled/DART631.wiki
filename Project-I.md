@@ -27,7 +27,7 @@ If you are new to programming, I recommend you tackle this assignment in Balsami
 
 If you are an old hand at programming, you can either tackle this in Balsamiq or I invite you to develop a functional slice of this app in whatever programming environment you like.
 
-Accompanying your app/app wireframe, you are to **include an approx. 1500 word essay motivating your app’s design**. In particular, it should establish the needs, invisibilities, and opportunities you are designing for, how you have designed for safety, dignity, and concerns around privacy, confidentiality and information sharing, how the app is distributed, and explore the wicked problems you have worked through in making design decisions.
+Alongside your app/app wireframe, you are to **write an essay of approx. 1500 words motivating your app’s design**. In particular, it should establish the needs, invisibilities, and opportunities you are designing for, how you have designed for safety, dignity, and concerns around privacy, confidentiality and information sharing, how the app is distributed, and explore the wicked problems you have worked through in making design decisions.
 
 A structure that you may find helpful in thinking through how to write the essay is:
 
@@ -36,11 +36,11 @@ A structure that you may find helpful in thinking through how to write the essay
 * A walk through of the design that explains and justifies the features 
 * Reflections, wicked problems, trade-offs
 
-On the day this project is due, you are also to **prepare a presentation of 5-10 minutes to share with the class**, where you explain your design motivations and app design to us, and also demonstrate its features and interactivity. Following this there will be around 5 minutes of feedback/crit/responses from the class.
+On the day the design work for the project is due, you are also to **prepare a presentation of 5-10 minutes to share with the class**, where you explain your design motivations and app design to us, and also demonstrate its features and interactivity. Following this there will be around 5 minutes of feedback/crit/responses from the class.
 
-
-## Due date and submission form
-This assignment is due by 1:30pm on Tuesday the 16th of October. We will run through the presentations during the class. Please submit your app/app wireframe files and essays to me via email.
+## Due dates and submission form
+* The **design work for this assignment is due by 1:30pm on Tuesday the 16th of October** . We will run through the presentations during the class. Please submit your app/app wireframe files via email.
+* The essay is due the next day by 11:59pm on Wednesday the 17th of October. Submit the essay via email.
 
 ## Grade weighting
 This project is worth 25% of your final grade.
