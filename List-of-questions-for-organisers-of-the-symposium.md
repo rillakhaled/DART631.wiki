@@ -21,3 +21,5 @@ Here are further links to check out. The www.homelesshub.ca is a good source of 
 * http://www.mmfim.ca/comparing-the-state-of-homelessness-in-different-cities/
 * http://www.iheartradio.ca/cjad/news/watch-ottawa-quebec-spending-400-million-on-homelessness-in-montreal-1.2338499
 * https://www.mcgilldaily.com/2017/10/montreals-municipal-government-must-take-action-to-end-homelessness/
+
+Beatriz also sent 4 reports on women & homelessness, all of which can be accessed through the folder code/reports on homelessness
