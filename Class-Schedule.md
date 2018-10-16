@@ -69,6 +69,7 @@ We will meet outside our regular classroom at 1:50pm and make our way over to th
 
 * **Deadline: [[Project I]]**
 * Demonstrations of Project I
+* [[Project II]] goes out.
 
 ### W8: 23.10: The Internet of Things
 
