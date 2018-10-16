@@ -94,7 +94,7 @@ Personality Traits in a Smart Home.](https://dl.acm.org/citation.cfm?id=2971757)
 
 * Lecture
 * Readings:
-  *  [Crawford, Kate, et al. 2015. Our metrics, ourselves: A hundred years of self-tracking from the weight scale to the wrist wearable device.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC0) - Cyrus
+  *  [Crawford, Kate, et al. 2015. Our metrics, ourselves: A hundred years of self-tracking from the weight scale to the wrist wearable device.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC0) - Rodrigo
   *  [Sharon, Tamar and Zandbergen, Dorian. 2017. From data fetishism to quantifying selves: Self-tracking practices and the other values of data.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC1) - Beatriz
 * Open studio
 
@@ -103,14 +103,14 @@ Personality Traits in a Smart Home.](https://dl.acm.org/citation.cfm?id=2971757)
 * Lecture
 * Readings:
   * [Dourish, Paul. 2004. “Being-in-the-World": Embodied Interaction. In Where the Action Is: The Foundations of Embodied Interaction.](http://reserves.concordia.ca/ares/ares.dll/plink?138D3FF8) - Seyed & Mandi
-  * [Hayles, N. Katherine. 1999. What Does it Mean to be Posthuman? In How We Became Posthuman.](http://reserves.concordia.ca/ares/ares.dll/plink?14EEE46F) - Cyrus
+  * [Hayles, N. Katherine. 1999. What Does it Mean to be Posthuman? In How We Became Posthuman.](http://reserves.concordia.ca/ares/ares.dll/plink?14EEE46F) - Ugo
 * Open studio.
 
 ### W12: 20.11: Nonhuman Design.
 
 * Lecture
 * Readings:
-  * [Smith, Nancy et al. 2017. Designing for Cohabitation: Naturecultures, Hybrids, and Decentering the Human in Design.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC3) - Rodrigo & Katrina
+  * [Smith, Nancy et al. 2017. Designing for Cohabitation: Naturecultures, Hybrids, and Decentering the Human in Design.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC3) - Katrina
   * [Jonsson, Li and Lenskjold, Tau. 2014. A foray into not-quite companion species: design experiments with urban animals as significant others.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC2) - Andrea
 * Open studio.
 
