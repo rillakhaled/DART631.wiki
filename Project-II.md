@@ -18,7 +18,7 @@ The project that you hand in does not need to be a single prototype, but may be 
 
 Importantly, it **must contain interactivity or computation**.
 
-Project 2 will also include an essay of approx. 3000 words. In this essay, I will be looking for the following:
+Project II will also include an essay of approx. 3000 words. In this essay, I will be looking for the following:
 
 * Problem framing: the conceptual and theoretical context your work builds on, including references to existing literature. In laying this out, you should also connect to your larger thesis project.
 * Problem setting: the design research question/aspect you set out to explore.
@@ -37,5 +37,5 @@ The **essay is due by 11:59pm on Friday the 30th of November**. Submit the essay
 ## Grade weighting
 This project is worth 40% of your final grade.
 
-Design work: 25%
-Essay: 15%
+* Design work: 25%
+* Essay: 15%
