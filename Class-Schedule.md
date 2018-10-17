@@ -73,7 +73,6 @@ We will meet outside our regular classroom at 1:50pm and make our way over to th
 
 ### W8: 23.10: The Internet of Things
 
-* Lecture
 * Readings:
   * [Nansen, Bjorn et al. 2014. An Internet of Social Things.](http://www.dourish.com/publications/2014/InternetOfSocialThings.pdf) - Abbie & Pooyan
   * [Mennicken, Sarah et al. 2016. “It’s like living with a friendly stranger”: Perceptions of
@@ -84,7 +83,6 @@ Personality Traits in a Smart Home.](https://dl.acm.org/citation.cfm?id=2971757)
 ### W9: 30.10: Sustainable Interaction Design
 
 * **Deadline: [[Basic Processing]]**
-* Lecture
 * Readings:
   * [Blevis, Eli. 2007. Sustainable Interaction Design: Invention & Disposal, Renewal & Reuse.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC5) - Firdous & Waylon
   * [Roedl, David et al. 2015. Sustainable Making? Balancing Optimism and Criticism in HCI Discourse.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC4) - Anna
@@ -93,7 +91,6 @@ Personality Traits in a Smart Home.](https://dl.acm.org/citation.cfm?id=2971757)
 
 ### W10: 06.11: Data and the Self
 
-* Lecture
 * Readings:
   *  [Crawford, Kate, et al. 2015. Our metrics, ourselves: A hundred years of self-tracking from the weight scale to the wrist wearable device.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC0) - Rodrigo
   *  [Sharon, Tamar and Zandbergen, Dorian. 2017. From data fetishism to quantifying selves: Self-tracking practices and the other values of data.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC1) - Beatriz
