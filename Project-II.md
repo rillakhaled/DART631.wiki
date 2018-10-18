@@ -35,7 +35,7 @@ The **design work for this assignment is due by 1:30pm on Tuesday the 27th of No
 The **essay is due by 11:59pm on Friday the 30th of November**. Submit the essay via email.
 
 ## Grade weighting
-This project is worth 40% of your final grade.
+This project is worth 45% of your final grade.
 
-* Design work: 25%
+* Design work: 30%
 * Essay: 15%
