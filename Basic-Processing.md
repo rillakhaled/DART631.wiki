@@ -1,10 +1,11 @@
 ## The Task
 
-Using everything that we have learned so far, make an interactive scene that can represent day or night.
+Using everything that we have learned so far, make an **interactive scene that can represent day and night**.
 
 The scene should use
 * random()
 * mouseX and mouseY
+* mouse input or keyboard input
 * at least 3 images
 * Conditional statements: if, else if, else (etc.)
 * a for loop or a while loop
