@@ -13,4 +13,9 @@ The scene should use
 I will also be paying attention to how tidy your program is, whether you have commented your code, etc.
 
 ## Due date and submission form
-This assignment is due by 1:30pm on Tuesday the 30th of October. Please submit a zipped folder containing your .pde file as well as a data folder, that contains images your program relies on. 
+This assignment is due by 1:30pm on Tuesday the 30th of October. Please submit a zipped folder containing: 
+
+* your .pde file
+* a data folder that contains images your program relies on
+
+The name of the folder should be the same as the name of your .pde file.
