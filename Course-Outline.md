@@ -42,7 +42,7 @@ You are expected to:
 
 ### Course website
 
-The website for CART 353 is this GitHub respository! It will be our primary means of communication. I will post all details on lecture schedules, readings, assignments, etc. on this wiki, all of the source code will be available via the repo, and your own repositories - linked to the wiki assignments pages - will be your primary means of submitting assignment work. 
+The website for CART 353 is this GitHub respository! It will be our primary means of communication. I will post all details on lecture schedules, readings, assignments, etc. on this wiki, all of the source code will be available via the repo.
 
 For returning grades on assignments to you, I will use a Moodle. This is accessible via MyConcordia.
 
