@@ -1,3 +1,15 @@
 ## The Task
 
-To be updated.
+Using everything that we have learned so far, make an interactive scene that can represent day or night.
+
+The scene should use
+* random()
+* mouseX and mouseY
+* at least 3 images
+* Conditional statements: if, else if, else (etc.)
+* a for loop or a while loop
+
+I will also be paying attention to how tidy your program is, whether you have commented your code, etc.
+
+## Due date and submission form
+This assignment is due by 1:30pm on Tuesday the 30th of October. Please submit a zipped folder containing your .pde file as well as a data folder, that contains images your program relies on. 
