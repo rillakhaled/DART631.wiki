@@ -113,11 +113,11 @@ All work/research related to DART 631 must be conducted in accordance with the u
 |**Exercise**| | |
 | [[Video Prototype]] | 11.09 | 2.5% | 
 | [[Basic Balsamiq]] | 25.09 | 2.5% |
-| [[Processing TBA]] | ?? | 2.5% |
-| [[Basic Arduino]] | 30.10 | 2.5% |
+| [[Basic Processing]] | 30.10 | 2.5% |
+| [[Basic Arduino]] | 06.11 | 2.5% |
 | **Project** | | |
 | [[Project I]] | 16.10 & 17.10 | 15% + 10% |
-| [[Project II]] | 27.11 | 45% |
+| [[Project II]] | 27.11  & 30.11 | 30% + 15% |
 | **Participation** | Throughout | 20% |
 
 Participation includes: presence, paper presentations, contribution in class (insightful additions to class conversations, questions, helping others, class wiki contributions).
