@@ -92,7 +92,7 @@ Personality Traits in a Smart Home.](https://dl.acm.org/citation.cfm?id=2971757)
 ### W10: 06.11: Data and the Self
 
 * Readings:
-  *  [Crawford, Kate, et al. 2015. Our metrics, ourselves: A hundred years of self-tracking from the weight scale to the wrist wearable device.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC0) - Rodrigo
+  *  [Crawford, Kate, et al. 2015. Our metrics, ourselves: A hundred years of self-tracking from the weight scale to the wrist wearable device.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC0) - Ugo
   *  [Sharon, Tamar and Zandbergen, Dorian. 2017. From data fetishism to quantifying selves: Self-tracking practices and the other values of data.](http://reserves.concordia.ca/ares/ares.dll/plink?14EF2CC1) - Beatriz
 * Arduino workshop II.
 * **Deadline: [[Basic Arduino]]**
@@ -102,7 +102,7 @@ Personality Traits in a Smart Home.](https://dl.acm.org/citation.cfm?id=2971757)
 * Lecture
 * Readings:
   * [Dourish, Paul. 2004. “Being-in-the-World": Embodied Interaction. In Where the Action Is: The Foundations of Embodied Interaction.](http://reserves.concordia.ca/ares/ares.dll/plink?138D3FF8) - Seyed & Mandi
-  * [Hayles, N. Katherine. 1999. What Does it Mean to be Posthuman? In How We Became Posthuman.](http://reserves.concordia.ca/ares/ares.dll/plink?14EEE46F) - Ugo
+  * [Hayles, N. Katherine. 1999. What Does it Mean to be Posthuman? In How We Became Posthuman.](http://reserves.concordia.ca/ares/ares.dll/plink?14EEE46F) - Rodrigo
 * Open studio.
 
 ### W12: 20.11: Nonhuman Design.
