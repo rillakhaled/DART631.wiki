@@ -4,7 +4,7 @@ Using everything that we have learned so far, make an **interactive scene that c
 
 The scene should use
 * random()
-* mouseX and mouseY
+* mouseX and/or mouseY
 * mouse input or keyboard input
 * at least 3 images
 * Conditional statements: if, else if, else (etc.)
